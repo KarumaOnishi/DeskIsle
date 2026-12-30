@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>DeskIsle</AssemblyName>
+    <Version>1.0.5</Version>
+    <Product>DeskIsle 桌屿</Product>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>DeskIsle.ico</ApplicationIcon>
+  </PropertyGroup>
+</Project>
+
+
+

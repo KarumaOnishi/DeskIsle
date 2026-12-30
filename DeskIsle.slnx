@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/DeskIsle.csproj" />
+  <Project Path="tests/DeskIsle.Tests.csproj" />
+</Solution>
